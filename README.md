@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/codingwithbhaskar/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Math
 |  |
 | ------- |
@@ -41,4 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Matrix
+|  |
+| ------- |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/codingwithbhaskar/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
+## Prefix Sum
+|  |
+| ------- |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/codingwithbhaskar/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 <!---LeetCode Topics End-->
