@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/codingwithbhaskar/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/codingwithbhaskar/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
+| [3379-transformed-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/3379-transformed-array) |
 ## Math
 |  |
 | ------- |
@@ -110,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/codingwithbhaskar/LeetCode/tree/master/0001-two-sum) |
+## Simulation
+|  |
+| ------- |
+| [3379-transformed-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/3379-transformed-array) |
 <!---LeetCode Topics End-->
