@@ -1,3 +1,4 @@
+// Dynamic programming
 // class Solution {
 //     public int maxProduct(int[] nums) {
 //         int max=nums[0];
@@ -14,6 +15,8 @@
 //         return result;
 //     }
 // }
+
+// prefix Suffix Approach
 class Solution {
     public int maxProduct(int[] nums) {
         int n = nums.length;
