@@ -1,12 +1,5 @@
 class Solution {
-    public static void run()
-    {
-        for(int i=0;i<500;i++)
-        {
-           int res= calculate("");
-        }
-    }
-    public static int calculate(String s) {
+    public int calculate(String s) {
         Stack<Integer> st=new Stack<>();
         int result=0;
         int sign=1;
