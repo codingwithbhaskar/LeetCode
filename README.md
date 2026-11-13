@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/codingwithbhaskar/LeetCode/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/codingwithbhaskar/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/codingwithbhaskar/LeetCode/tree/master/0058-length-of-last-word) |
+| [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -106,11 +108,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/codingwithbhaskar/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/codingwithbhaskar/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/codingwithbhaskar/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/codingwithbhaskar/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 ## Bracket Sequences
 |  |
 | ------- |
