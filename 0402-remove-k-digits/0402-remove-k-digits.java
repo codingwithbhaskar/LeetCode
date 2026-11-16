@@ -1,5 +1,9 @@
 class Solution {
     public String removeKdigits(String num, int k) {
+        if(k >= num.length() || num.length()==0) {
+            return "0";
+        }
+
         Stack<Character> stack=new Stack<>();
 
         for(int i=0;i<num.length();i++)
