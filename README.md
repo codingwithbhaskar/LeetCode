@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/codingwithbhaskar/LeetCode/tree/master/0058-length-of-last-word) |
 | [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 | [0402-remove-k-digits](https://github.com/codingwithbhaskar/LeetCode/tree/master/0402-remove-k-digits) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/codingwithbhaskar/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/codingwithbhaskar/LeetCode/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0032-longest-valid-parentheses) |
 ## Hash Table
 |  |
 | ------- |
@@ -148,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0152-maximum-product-subarray](https://github.com/codingwithbhaskar/LeetCode/tree/master/0152-maximum-product-subarray) |
 ## Design
 |  |
