@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0189-rotate-array) |
 | [0561-array-partition](https://github.com/codingwithbhaskar/LeetCode/tree/master/0561-array-partition) |
 | [0896-monotonic-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0896-monotonic-array) |
+| [0946-validate-stack-sequences](https://github.com/codingwithbhaskar/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/codingwithbhaskar/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3379-transformed-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/3379-transformed-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/codingwithbhaskar/LeetCode/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 | [0402-remove-k-digits](https://github.com/codingwithbhaskar/LeetCode/tree/master/0402-remove-k-digits) |
+| [0946-validate-stack-sequences](https://github.com/codingwithbhaskar/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Bracket Sequences
 |  |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0946-validate-stack-sequences](https://github.com/codingwithbhaskar/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [3379-transformed-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/3379-transformed-array) |
 ## Greedy
 |  |
