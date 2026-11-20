@@ -1,20 +1,22 @@
 class MyStack {
-    Queue<Integer> q;
+    private Queue<Integer> q;
+
     public MyStack() {
-        q=new ArrayDeque<>();
+        // Use ArrayDeque instead of new Queue<>()
+        q = new ArrayDeque<>();
     }
     
     public void push(int x) {
-        q.add(x);
-        int size=q.size();
-        for(int i=1;i<size;i++)
-        {
-            q.add(q.remove());
+        q.offer(x);
+        int size = q.size();
+        // Move all previous elements behind the newly added element
+        for (int i = 0; i < size - 1; i++) {
+            q.offer(q.poll());
         }
     }
     
     public int pop() {
-        return q.remove();
+        return q.poll();
     }
     
     public int top() {
