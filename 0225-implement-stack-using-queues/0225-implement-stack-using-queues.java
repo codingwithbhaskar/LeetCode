@@ -1,25 +1,29 @@
 class MyStack {
-    private Queue<Integer> q;
-
+    Queue<Integer> q;
+    
     public MyStack() {
-        // Use ArrayDeque instead of new Queue<>()
-        q = new ArrayDeque<>();
+        q = new LinkedList<>();
     }
     
     public void push(int x) {
-        q.offer(x);
+        q.add(x);
         int size = q.size();
-        // Move all previous elements behind the newly added element
-        for (int i = 0; i < size - 1; i++) {
-            q.offer(q.poll());
+        for (int i = 1; i < size; i++) {
+            q.add(q.remove());
         }
     }
     
     public int pop() {
-        return q.poll();
+        if (q.isEmpty()) {
+            return -1;
+        }
+        return q.remove();
     }
     
     public int top() {
+        if (q.isEmpty()) {
+            return -1;
+        }
         return q.peek();
     }
     
@@ -27,6 +31,7 @@ class MyStack {
         return q.isEmpty();
     }
 }
+
 
 /**
  * Your MyStack object will be instantiated and called as such:
