@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/codingwithbhaskar/LeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/codingwithbhaskar/LeetCode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/codingwithbhaskar/LeetCode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/codingwithbhaskar/LeetCode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/codingwithbhaskar/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/codingwithbhaskar/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/codingwithbhaskar/LeetCode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/codingwithbhaskar/LeetCode/tree/master/0067-add-binary) |
 | [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 | [0402-remove-k-digits](https://github.com/codingwithbhaskar/LeetCode/tree/master/0402-remove-k-digits) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/codingwithbhaskar/LeetCode/tree/master/0067-add-binary) |
 | [0946-validate-stack-sequences](https://github.com/codingwithbhaskar/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [3379-transformed-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/3379-transformed-array) |
 ## Greedy
@@ -212,4 +215,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/codingwithbhaskar/LeetCode/tree/master/0051-n-queens) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/codingwithbhaskar/LeetCode/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
