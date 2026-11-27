@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/codingwithbhaskar/LeetCode/tree/master/0067-add-binary) |
 | [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 | [0402-remove-k-digits](https://github.com/codingwithbhaskar/LeetCode/tree/master/0402-remove-k-digits) |
+| [0451-sort-characters-by-frequency](https://github.com/codingwithbhaskar/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/codingwithbhaskar/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Divide and Conquer
 |  |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/codingwithbhaskar/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+| [0451-sort-characters-by-frequency](https://github.com/codingwithbhaskar/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Merge Sort
 |  |
 | ------- |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/codingwithbhaskar/LeetCode/tree/master/0001-two-sum) |
+| [0451-sort-characters-by-frequency](https://github.com/codingwithbhaskar/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Simulation
 |  |
 | ------- |
@@ -160,10 +163,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/codingwithbhaskar/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0561-array-partition](https://github.com/codingwithbhaskar/LeetCode/tree/master/0561-array-partition) |
 ## Counting Sort
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/codingwithbhaskar/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0561-array-partition](https://github.com/codingwithbhaskar/LeetCode/tree/master/0561-array-partition) |
 ## Dynamic Programming
 |  |
@@ -219,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/codingwithbhaskar/LeetCode/tree/master/0067-add-binary) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/codingwithbhaskar/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
