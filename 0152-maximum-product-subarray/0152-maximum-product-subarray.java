@@ -19,6 +19,9 @@
 // prefix Suffix Approach
 class Solution {
     public int maxProduct(int[] nums) {
+        if (nums == null || nums.length == 0) {
+            return 0;
+        }
         int n = nums.length;
         int prefix = 1;
         int suffix = 1;
