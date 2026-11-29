@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/codingwithbhaskar/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/codingwithbhaskar/LeetCode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/codingwithbhaskar/LeetCode/tree/master/0641-design-circular-deque) |
+| [0933-number-of-recent-calls](https://github.com/codingwithbhaskar/LeetCode/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/codingwithbhaskar/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/codingwithbhaskar/LeetCode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/codingwithbhaskar/LeetCode/tree/master/0641-design-circular-deque) |
+| [0933-number-of-recent-calls](https://github.com/codingwithbhaskar/LeetCode/tree/master/0933-number-of-recent-calls) |
 ## String Matching
 |  |
 | ------- |
@@ -245,4 +247,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/codingwithbhaskar/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/codingwithbhaskar/LeetCode/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
