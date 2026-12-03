@@ -1,60 +1,92 @@
-class FrontMiddleBackQueue {
-    Deque<Integer> front ;
-    Deque<Integer> back ;
-    public FrontMiddleBackQueue() {
-        front = new ArrayDeque<>();
-        back = new ArrayDeque<>();
-    }
+// class FrontMiddleBackQueue {
+//     Deque<Integer> front ;
+//     Deque<Integer> back ;
+//     public FrontMiddleBackQueue() {
+//         front = new ArrayDeque<>();
+//         back = new ArrayDeque<>();
+//     }
     
-    // Keep front.size() <= back.size() <= front.size() + 1
-    private void rebalance()
-    {
-        if(front.size() > back.size())
-            back.addFirst(front.removeLast());
+//     // Keep front.size() <= back.size() <= front.size() + 1
+//     private void rebalance()
+//     {
+//         if(front.size() > back.size())
+//             back.addFirst(front.removeLast());
         
-        else if(back.size() > front.size()+1)
-            front.addLast(back.removeFirst());
+//         else if(back.size() > front.size()+1)
+//             front.addLast(back.removeFirst());
+//     }
+
+//     public void pushFront(int val) {
+//         front.addFirst(val);
+//         rebalance();
+//     }
+    
+//     public void pushMiddle(int val) {
+//         front.addLast(val);
+//         rebalance();
+//     }
+    
+//     public void pushBack(int val) {
+//         back.addLast(val);
+//         rebalance();
+//     }
+    
+//     public int popFront() {
+//         if(back.isEmpty())
+//             return -1;
+//         int val = front.isEmpty() ? back.removeFirst() : front.removeFirst();
+//         rebalance();
+//         return val;
+//     }
+    
+//     public int popMiddle() {
+//         if(back.isEmpty())
+//             return -1;
+//         int val=(front.size()==back.size() ? front.removeLast() : back.removeFirst());
+//         rebalance();
+//         return val;
+//     }
+    
+//     public int popBack() {
+//         if (back.isEmpty()) 
+//             return -1;
+//         int val = back.removeLast();
+//         rebalance();
+//         return val;
+//     }
+// }
+
+//Array List Aproach
+class FrontMiddleBackQueue {
+    private final List<Integer> q;
+    public FrontMiddleBackQueue() {
+        q = new ArrayList<>();
+    }
+    public void pushFront(int val) {
+        q.addFirst(val);
     }
 
-    public void pushFront(int val) {
-        front.addFirst(val);
-        rebalance();
-    }
-    
     public void pushMiddle(int val) {
-        front.addLast(val);
-        rebalance();
+        q.add(q.size() / 2, val);
     }
-    
+
     public void pushBack(int val) {
-        back.addLast(val);
-        rebalance();
+        q.addLast(val);
     }
-    
+
     public int popFront() {
-        if(back.isEmpty())
-            return -1;
-        int val = front.isEmpty() ? back.removeFirst() : front.removeFirst();
-        rebalance();
-        return val;
+        return q.isEmpty() ? -1 : q.removeFirst();
     }
-    
+
     public int popMiddle() {
-        if(back.isEmpty())
-            return -1;
-        int val=(front.size()==back.size() ? front.removeLast() : back.removeFirst());
-        rebalance();
-        return val;
+        return q.isEmpty() ? -1 : q.remove((q.size() - 1) / 2);
     }
-    
+
     public int popBack() {
-        if (back.isEmpty()) 
-            return -1;
-        int val = back.removeLast();
-        rebalance();
-        return val;
+        return q.isEmpty() ? -1 : q.removeLast();
     }
 }
+
 
 /**
  * Your FrontMiddleBackQueue object will be instantiated and called as such:
