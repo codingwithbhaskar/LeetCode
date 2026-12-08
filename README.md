@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/codingwithbhaskar/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/codingwithbhaskar/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/codingwithbhaskar/LeetCode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0561-array-partition](https://github.com/codingwithbhaskar/LeetCode/tree/master/0561-array-partition) |
 | [0622-design-circular-queue](https://github.com/codingwithbhaskar/LeetCode/tree/master/0622-design-circular-queue) |
@@ -81,12 +82,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/codingwithbhaskar/LeetCode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/codingwithbhaskar/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/codingwithbhaskar/LeetCode/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 | [0633-sum-of-square-numbers](https://github.com/codingwithbhaskar/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/codingwithbhaskar/LeetCode/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
@@ -296,4 +299,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/codingwithbhaskar/LeetCode/tree/master/0141-linked-list-cycle) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codingwithbhaskar/LeetCode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codingwithbhaskar/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codingwithbhaskar/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codingwithbhaskar/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
