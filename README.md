@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/codingwithbhaskar/LeetCode/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/codingwithbhaskar/LeetCode/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/codingwithbhaskar/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/codingwithbhaskar/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/codingwithbhaskar/LeetCode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/codingwithbhaskar/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/codingwithbhaskar/LeetCode/tree/master/0206-reverse-linked-list) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/codingwithbhaskar/LeetCode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/codingwithbhaskar/LeetCode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/codingwithbhaskar/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/codingwithbhaskar/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/codingwithbhaskar/LeetCode/tree/master/0143-reorder-list) |
 | [0189-rotate-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/codingwithbhaskar/LeetCode/tree/master/0234-palindrome-linked-list) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/codingwithbhaskar/LeetCode/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/codingwithbhaskar/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/codingwithbhaskar/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/codingwithbhaskar/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Simulation
 |  |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/codingwithbhaskar/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/codingwithbhaskar/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 ## Enumeration
 |  |
 | ------- |
