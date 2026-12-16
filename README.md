@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/codingwithbhaskar/LeetCode/tree/master/0224-basic-calculator) |
 | [0258-add-digits](https://github.com/codingwithbhaskar/LeetCode/tree/master/0258-add-digits) |
 | [0633-sum-of-square-numbers](https://github.com/codingwithbhaskar/LeetCode/tree/master/0633-sum-of-square-numbers) |
+| [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/codingwithbhaskar/LeetCode/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/codingwithbhaskar/LeetCode/tree/master/0035-search-insert-position) |
 | [0633-sum-of-square-numbers](https://github.com/codingwithbhaskar/LeetCode/tree/master/0633-sum-of-square-numbers) |
+| [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/codingwithbhaskar/LeetCode/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
 ## String
 |  |
 | ------- |
