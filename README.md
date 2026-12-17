@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/codingwithbhaskar/LeetCode/tree/master/0561-array-partition) |
 | [0622-design-circular-queue](https://github.com/codingwithbhaskar/LeetCode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/codingwithbhaskar/LeetCode/tree/master/0641-design-circular-deque) |
+| [0724-find-pivot-index](https://github.com/codingwithbhaskar/LeetCode/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/codingwithbhaskar/LeetCode/tree/master/0896-monotonic-array) |
 | [0946-validate-stack-sequences](https://github.com/codingwithbhaskar/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/codingwithbhaskar/LeetCode/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/codingwithbhaskar/LeetCode/tree/master/0724-find-pivot-index) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/codingwithbhaskar/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Binary Search
 |  |
